@@ -1,4 +1,4 @@
-# 🔬 Cancer Cell Classification  
+# 🔬 Cancer Cell Class Classification  
 
 ## 📝 Overview  
 This project leverages a **Support Vector Machine (SVM)** model to classify cancer cells based on sample data. The objective is to **distinguish between malignant and benign cells** with high accuracy, achieving an impressive **99% classification accuracy**.  
